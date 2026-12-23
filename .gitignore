@@ -1,0 +1,41 @@
+# Python / Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large intermediate & generated datasets (archived in GitHub Releases)
+raw_pdf/
+raw_png/
+crop/
+rotated_*/
+annotated_images/
+rec_bound/
+to_be_reviewed/
+final_dataset/
+final_dataset_*/
+output/
+pico/
+final_font/
+temo/
+excel/
+release_assets/
+
+# Large binary / font source / archive files (keep .ttf / .woff2 used by GitHub Pages)
+*.sfd
+*.AppImage
+*.zip
+*.tar.gz
+*.bmp
+
+# Local third-party tool binaries (re-downloadable)
+potrace-*/
+picosvg-main/
